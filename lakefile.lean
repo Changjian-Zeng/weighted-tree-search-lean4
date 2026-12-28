@@ -8,6 +8,7 @@ require mathlib from git
 
 @[default_target]
 lean_lib WeightedTreeSearch where
+  srcDir := "src"
   allowNonModules := true
   roots := #[
     `Basic, `Bound, `Build, `Charge, `Components, `Cut, `Delete, `Direction, `Extra,

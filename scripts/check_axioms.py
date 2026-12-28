@@ -37,7 +37,7 @@ bad = {str(p): sorted(set(forbidden.findall(s))) for p,s in sources.items() if f
 if bad:
     sys.exit(f"Unexpected tokens: {bad}")
 roots = set(re.findall(r"\x60(\w+)", sources.pop(Path("lakefile.lean"))))
-expected = {Path(name+".lean") for name in roots}
+expected = {Path("src") / (name + ".lean") for name in roots}
 if expected != set(sources):
     sys.exit(f"Check Lake roots: {expected.symmetric_difference(sources)}")
 targets = set()

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this Lean 4 formalization when using the repository."
+type: software
+title: "Constant-Factor Approximation and Integrality Gap for Generalized Binary Search in Weighted Trees (Lean 4 Formalization)"
+authors:
+  - family-names: Zeng
+    given-names: Changjian
+    orcid: "https://orcid.org/0009-0002-4480-3801"
+repository-code: "https://github.com/Changjian-Zeng/weighted-tree-search-lean4"
+url: "https://github.com/Changjian-Zeng/weighted-tree-search-lean4"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - formal verification
+  - weighted tree search
+  - approximation algorithms
+  - integrality gap

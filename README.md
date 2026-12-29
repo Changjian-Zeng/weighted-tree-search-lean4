@@ -1,6 +1,8 @@
 # A 12-Approximation for Generalized Binary Search in Weighted Trees
 
 [![Lean 4 CI](https://github.com/Changjian-Zeng/weighted-tree-search-lean4/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/Changjian-Zeng/weighted-tree-search-lean4/actions/workflows/lean_ci.yml)
+[![Paper DOI 10.5281/zenodo.25734440](https://img.shields.io/badge/Paper_DOI-10.5281%2Fzenodo.25734440-0077B6)](https://doi.org/10.5281/zenodo.25734440)
+[![Software DOI 10.5281/zenodo.25734401](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.25734401-087F68)](https://doi.org/10.5281/zenodo.25734401)
 
 A query at a vertex costs its price. It either finds the hidden target or points to the next vertex on the path to it. The goal is to minimize the **worst total cost** over all targets.
 
